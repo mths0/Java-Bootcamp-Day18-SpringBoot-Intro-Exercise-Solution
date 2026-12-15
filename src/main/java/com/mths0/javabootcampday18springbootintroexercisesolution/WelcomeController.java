@@ -11,7 +11,6 @@ import java.util.List;
 public class WelcomeController {
 
 
-
     @GetMapping("/name")
     public String name() {
         return "My name is Mohannad Alshahrani";
@@ -26,10 +25,12 @@ public class WelcomeController {
     public String status() {
         return "Everything is OK";
     }
+
     @GetMapping("/health")
     public String health() {
         return "Server health is up and running";
     }
+
     @GetMapping("/names")
     public List<String> names() {
         List<String> names = new ArrayList<>();
